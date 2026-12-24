@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <form>
+    <fieldset>
+        <legend>Informations personnelles</legend>
+
+        <label for="nom">Nom complet :</label>
+        <input type="text" id="nom" name="nom"
+               value="Bechrouri Anes"
+               required minlength="3">
+
+        <label for="email">Adresse e-mail :</label>
+        <input type="email" id="email" name="email"
+               value="Bechrourianes2005@gmail.com"
+               required>
+
+        <label for="telephone">Téléphone :</label>
+        <input type="tel" id="telephone" name="telephone"
+               value="0798973542">
+
+        <label for="date">Date de naissance :</label>
+        <input type="date" id="date" name="date"
+               value="2004-02-21">
+
+        <p>Type de demande :</p>
+        <select name="sujet" required>
+            <option value="">Choisir un sujet</option>
+            <option value="information">Information</option>
+            <option value="partenariat" selected>Partenariat</option>
+            <option value="autre">Autre</option>
+        </select>
+
+        <p>Centres d'intérêt :</p>
+
+        <input type="checkbox" id="web" name="interets"
+               value="web" checked>
+        <label for="web">Développement web</label>
+
+        <input type="checkbox" id="ia" name="interets"
+               value="ia">
+        <label for="ia">Intelligence artificielle</label>
+
+        <label for="message">Message :</label>
+        <textarea id="message" name="message"
+                  rows="5" required>Bonjour,
+
+Je souhaite vous contacter afin de discuter d'une éventuelle collaboration dans le domaine du développement web. Je suis motivé à développer mes compétences, à partager mes connaissances et à participer à des projets intéressants.
+
+Je serais ravi d'échanger avec vous à ce sujet.
+
+Cordialement,
+Bechrouri Anes.</textarea>
+
+        <button type="submit">Envoyer</button>
+        <button type="reset">Réinitialiser</button>
+    </fieldset>
+</form>
+</body>
+</html>
